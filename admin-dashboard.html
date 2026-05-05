@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Admin Dashboard</title><link rel="stylesheet" href="./css/style.css"></head>
+<body>
+  <header class="site-header"><nav class="navbar container"><div class="brand"><img class="brand-logo" src="./images/quickly-rent-logo.png" alt="Quickly Rent logo"><span class="brand-text">Admin Dashboard</span></div><button id="logoutAdmin" class="btn">Logout</button></nav></header>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <button class="btn tab-btn" data-tab="cars">Cars</button>
+      <button class="btn tab-btn" data-tab="agencies">Agencies</button>
+      <button class="btn tab-btn" data-tab="insurance">Insurance Companies</button>
+      <button class="btn tab-btn" data-tab="bookings">Bookings</button>
+      <button class="btn tab-btn" data-tab="complaints">Complaints</button>
+      <button class="btn tab-btn" data-tab="ratings">Ratings</button>
+      <button class="btn tab-btn" data-tab="contacts">Owner Contacts</button>
+    </aside>
+    <main class="admin-main">
+      <section id="tab-cars" class="tab-panel active"><h3>Cars Management</h3><div id="carsAdmin"></div></section>
+      <section id="tab-agencies" class="tab-panel"><h3>Agencies Management</h3><div id="agenciesAdmin"></div></section>
+      <section id="tab-insurance" class="tab-panel"><h3>Insurance Management</h3><div id="insuranceAdmin"></div></section>
+      <section id="tab-bookings" class="tab-panel"><h3>Bookings</h3><div id="bookingsAdmin"></div></section>
+      <section id="tab-complaints" class="tab-panel"><h3>Complaints</h3><div id="complaintsAdmin"></div></section>
+      <section id="tab-ratings" class="tab-panel"><h3>Ratings</h3><div id="ratingsAdmin"></div></section>
+      <section id="tab-contacts" class="tab-panel"><h3>Owner Contact Section</h3><div id="contactsAdmin"></div></section>
+    </main>
+  </div>
+  <script src="./data/data.js"></script><script src="./js/storage.js"></script><script src="./js/i18n-global.js"></script><script src="./js/admin-dashboard.js"></script>
+</body>
+</html>

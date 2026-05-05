@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agencies - Quickly Rent</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="navbar container"><div class="brand"><img class="brand-logo" src="./images/quickly-rent-logo.png" alt="Quickly Rent logo"><span class="brand-text">Quickly Rent</span></div><div class="footer-links"><a href="./index.html" data-key="navHome">Home</a><a href="./contact.html" data-key="navContact">Contact</a></div></nav></header>
+  <main class="container section-pad card">
+    <h2 data-key="stepSelectAgency">Step 2 - Select Agency</h2>
+    <p class="muted" id="flowMeta"></p>
+    <div class="search-row search-grid">
+      <input id="agencySearchInput" type="search" data-key-placeholder="searchAgencyPlaceholder" placeholder="Search agencies by name or wilaya...">
+      <select id="wilayaFilter">
+        <option value="" data-key="allWilayas">All Wilayas</option>
+      </select>
+      <select id="advantageFilter">
+        <option value="" data-key="allAdvantages">All Advantages</option>
+        <option value="insurance" data-key="advInsurance">Insurance Support</option>
+        <option value="price" data-key="advPrice">Best Price</option>
+        <option value="delivery" data-key="advDelivery">Delivery</option>
+        <option value="luxury" data-key="advLuxury">Luxury Cars</option>
+        <option value="economy" data-key="advEconomy">Economy Cars</option>
+        <option value="airport" data-key="advAirport">Airport Pickup</option>
+        <option value="business" data-key="advBusiness">Business Plans</option>
+      </select>
+    </div>
+    <div id="agencyCards" class="cars-grid"></div>
+  </main>
+  <script src="./data/data.js"></script>
+  <script src="./js/storage.js"></script>
+  <script src="./js/i18n-global.js"></script>
+  <script src="./js/agencies.js"></script>
+</body>
+</html>

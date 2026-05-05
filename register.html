@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - Quickly Rent</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <div class="brand">
+        <img class="brand-logo" src="./images/quickly-rent-logo.png" alt="Quickly Rent logo">
+        <span class="brand-text">Quickly Rent</span>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html" data-key="navHome">Home</a>
+        <a href="./login.html" data-key="signIn">Sign In</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section-pad auth-page">
+    <section class="card auth-card">
+      <h2 data-key="createAccount">Create Account</h2>
+      <p class="muted" data-key="registerSubtext">Register to continue your booking flow.</p>
+
+      <form id="registerForm">
+        <label>
+          <span data-key="fullName">Full Name (Nom + Prenom)</span>
+          <input id="regFullName" type="text" autocomplete="name" required>
+        </label>
+        <label>
+          <span data-key="email">Email</span>
+          <input id="regEmail" type="email" autocomplete="email" required>
+        </label>
+        <label>
+          <span data-key="phoneNumber">Phone Number</span>
+          <input id="regPhone" type="tel" autocomplete="tel" required>
+        </label>
+        <label>
+          <span data-key="password">Password</span>
+          <input id="regPassword" type="password" autocomplete="new-password" required>
+        </label>
+        <button class="btn btn-primary full" type="submit" data-key="continueLabel">Continue</button>
+      </form>
+
+      <form id="otpForm" class="hidden">
+        <label>
+          <span data-key="verificationCodeOtp">Verification Code (OTP)</span>
+          <input id="otpCode" type="text" inputmode="numeric" required>
+        </label>
+        <button class="btn btn-primary full" type="submit" data-key="verifyCreateAccount">Verify & Create Account</button>
+      </form>
+
+      <p id="registerMessage" class="auth-message muted" aria-live="polite"></p>
+      <p class="muted"><span data-key="alreadyRegistered">Already registered?</span> <a href="./login.html" data-key="signInLower">Sign in</a>.</p>
+    </section>
+  </main>
+
+  <script src="./js/storage.js"></script>
+  <script src="./js/i18n-global.js"></script>
+  <script src="./js/register.js"></script>
+</body>
+</html>

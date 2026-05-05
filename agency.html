@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Agency Details</title><link rel="stylesheet" href="./css/style.css"></head>
+<body>
+  <header class="site-header"><nav class="navbar container"><div class="brand"><img class="brand-logo" src="./images/quickly-rent-logo.png" alt="Quickly Rent logo"><span class="brand-text" data-key="agencyInfoTitle">Agency Information</span></div><a href="./agencies.html" data-key="back">Back</a></nav></header>
+  <main class="container section-pad card">
+    <div id="agencyDetails"></div>
+    <section class="section-pad card" style="margin-top:14px;">
+      <h3 data-key="availableCars">Available Cars</h3>
+      <div id="agencyCarsList" class="cars-grid"></div>
+    </section>
+    <h3 data-key="rateThisAgency">Rate this Agency</h3>
+    <div id="agencyStars" class="stars"></div>
+    <textarea id="agencyComment" rows="4" data-key-placeholder="optionalComment" placeholder="Optional comment"></textarea>
+    <button id="submitAgencyRating" class="btn btn-primary full" data-key="submit">Submit</button>
+  </main>
+  <script src="./data/data.js"></script><script src="./js/storage.js"></script><script src="./js/i18n-global.js"></script><script src="./js/agency.js"></script>
+</body>
+</html>

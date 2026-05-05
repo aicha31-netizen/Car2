@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Booking - Quickly Rent</title><link rel="stylesheet" href="./css/style.css"></head>
+<body>
+  <header class="site-header"><nav class="navbar container"><div class="brand"><img class="brand-logo" src="./images/quickly-rent-logo.png" alt="Quickly Rent logo"><span class="brand-text">Quickly Rent</span></div><div class="footer-links"><a href="./cars.html" data-key="back">Back</a></div></nav></header>
+  <main class="container section-pad">
+    <div class="booking-layout">
+      <section class="card booking-main">
+        <h2 data-key="stepBookingDetails">Step 4 - Booking Details</h2>
+        <form id="bookingPageForm">
+          <div class="grid two">
+            <label><span data-key="emailRequired">Email (required for confirmation)</span><input id="userEmail" type="email" required></label>
+            <label><span data-key="insurancePartner">Insurance Partner</span><select id="insurancePartner"></select></label>
+          </div>
+          <label class="insurance-option"><input type="checkbox" id="insuranceCheck"><span data-key="addInsurance">Add Insurance</span></label>
+          <button class="btn btn-primary" type="submit" data-key="confirmContinue">Confirm & Continue</button>
+        </form>
+      </section>
+      <aside class="summary card"><h3 data-key="summary">Summary</h3><div id="bookingSummary"></div></aside>
+    </div>
+  </main>
+  <script src="./data/data.js"></script><script src="./js/storage.js"></script><script src="./js/i18n-global.js"></script><script src="./js/booking.js"></script>
+</body>
+</html>

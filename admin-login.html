@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <main class="container section-pad card" style="max-width:500px;">
+
+    <h2>Owner Admin Login</h2>
+
+    <form id="adminLoginForm">
+
+      <label>
+        Username
+        <input id="adminUser" type="text" required>
+      </label>
+
+      <label>
+        Password
+        <input id="adminPass" type="password" required>
+      </label>
+
+      <button class="btn btn-primary full" type="submit">
+        Login
+      </button>
+
+    </form>
+
+    <p id="adminLoginMsg" class="muted"></p>
+
+  </main>
+
+  <script src="./data/data.js"></script>
+  <script src="./js/storage.js"></script>
+  <script src="./js/i18n-global.js"></script>
+  <script src="./js/admin-login.js"></script>
+
+</body>
+</html>

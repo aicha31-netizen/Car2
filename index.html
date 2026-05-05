@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quickly Rent - Smart Car Rental & Insurance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <div class="brand">
+        <img class="brand-logo" src="./images/quickly-rent-logo.png" alt="Quickly Rent logo">
+        <span class="brand-text">Quickly Rent</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" data-nav-link data-key="navHome">Home</a></li>
+        <li><a href="./cars.html" data-nav-link data-key="navRent">Rent a Car</a></li>
+        <li><a href="#insuranceSection" data-nav-link data-key="navInsurance">Insurance</a></li>
+        <li><a href="#siteFooter" data-nav-link data-key="navContact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <select id="langSwitcher" aria-label="Language">
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <option value="ar">العربية</option>
+        </select>
+        <div class="auth-actions">
+          <a class="auth-btn auth-signin" href="./login.html" data-key="signIn">Sign In</a>
+          <a class="auth-btn auth-signup" href="./register.html" data-key="signUp">Sign Up</a>
+        </div>
+        <a id="adminBtn" class="btn btn-primary admin-nav-btn" href="./admin.html">Admin Dashboard</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="hero-badge">Trusted Agencies Across Algeria</p>
+      <h1>Drive Anytime.<br>Even When Life Stops You.</h1>
+      <p>Rent cars anywhere in Algeria<br>Get a replacement car in case of accident</p>
+
+      <div class="hero-cta-group">
+        <a class="btn btn-search hero-btn-primary" href="#bookingSection">Start Renting</a>
+        <a class="btn hero-btn-secondary" href="./agencies.html">Explore Agencies</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section id="bookingSection" class="booking-section container">
+      <div class="booking-layout">
+        <div class="booking-main card">
+          <h2 data-key="stepLocationDate">Step 1 - Location & Date</h2>
+          <form id="homeFlowForm" class="booking-form">
+            <div class="grid two">
+              <label class="form-field">
+                <span class="field-title"><span class="field-icon" aria-hidden="true">📍</span><span data-key="wilayaLabel">Wilaya</span></span>
+                <select id="wilayaSelect" required></select>
+                <small id="wilayaError" class="field-error" aria-live="polite"></small>
+              </label>
+              <label class="form-field">
+                <span class="field-title"><span class="field-icon" aria-hidden="true">📅</span><span data-key="pickupLabel">Pickup Date & Time</span></span>
+                <input id="pickupDate" type="datetime-local" required>
+                <small id="pickupError" class="field-error" aria-live="polite"></small>
+              </label>
+            </div>
+            <div class="grid two">
+              <label class="form-field">
+                <span class="field-title"><span class="field-icon" aria-hidden="true">📅</span><span data-key="returnLabel">Return Date & Time</span></span>
+                <input id="returnDate" type="datetime-local" required>
+                <small id="returnError" class="field-error" aria-live="polite"></small>
+              </label>
+              <label class="form-field form-field-action">
+                <span class="field-title" data-key="continueFlow">Continue Flow</span>
+                <button class="btn btn-search" type="submit" data-key="search">Search</button>
+              </label>
+            </div>
+          </form>
+          <p id="formFeedback" class="muted form-feedback" aria-live="polite"></p>
+          <div class="inline flow-tabs">
+            <button class="btn btn-primary" id="rentTabBtn" type="button" data-key="rentCarTab">Rent a Car</button>
+            <button class="btn" id="insuranceTabBtn" type="button" data-key="insuranceReplaceTab">Insurance Replacement</button>
+          </div>
+        </div>
+        <aside class="summary card">
+          <h3 data-key="bookingJourney">Multi-Page Booking Flow</h3>
+          <p data-key="journeyHome">1. Home</p>
+          <p data-key="journeyAgencies">2. Agencies</p>
+          <p data-key="journeyCars">3. Cars</p>
+          <p data-key="journeyBooking">4. Booking</p>
+          <p data-key="journeyConfirmation">5. Confirmation</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="container section-pad">
+      <h2 class="center" data-key="accidentTitle">Got into an accident? We've got you covered.</h2>
+      <p class="center muted" data-key="accidentSubtitle">Get a replacement car in 3 easy steps</p>
+      <div class="cards-3">
+        <article class="card feature-card"><strong>1</strong><h4>Declare</h4><p>your incident</p></article>
+        <article class="card feature-card"><strong>2</strong><h4>Insurance</h4><p>validates</p></article>
+        <article class="card feature-card"><strong>3</strong><h4>Get a replacement car</h4><p>instantly</p></article>
+      </div>
+      <div class="center"><a class="btn btn-search feature-cta" href="./contact.html" data-key="requestReplacement">Request Replacement Car</a></div>
+    </section>
+
+    <section class="container section-pad faq-card card">
+      <h2 class="center" data-key="faqTitle">Frequently Asked Questions</h2>
+      <details><summary>How do I rent a car?</summary><p>Choose wilaya, date/time, agency, car, then confirm booking.</p></details>
+      <details open><summary>What are the conditions?</summary><p>Valid driving documents and accepted booking terms are required.</p></details>
+      <details><summary>How does insurance replacement work?</summary><p>Insurance agencies can assign a replacement vehicle through partner rental agencies.</p></details>
+      <details><summary>Can I rent a car with a chauffeur?</summary><p>Yes, filter by chauffeur option on cars page.</p></details>
+    </section>
+
+    <section id="insuranceSection" class="container section-pad insurance-banner card">
+      <h2 data-key="insuranceCompaniesTitle">For Insurance Companies</h2>
+      <ul>
+        <li>Reduce customer complaints</li>
+        <li>Instant car availability</li>
+        <li>Digital claim tracking</li>
+      </ul>
+      <a href="./contact.html" class="btn btn-search" data-key="partnerWithUs">Partner with us</a>
+    </section>
+  </main>
+
+  <footer id="siteFooter" class="insurance-section container card">
+    <h3 data-key="contactOwner">Contact the Owner</h3>
+    <p id="ownerFooter"></p>
+    <a href="./contact.html" class="btn btn-primary" data-key="contactPage">Contact Page</a>
+    <a href="./rate-us.html" class="btn" data-key="rateUs">Rate Us</a>
+  </footer>
+
+  <script src="./data/data.js"></script>
+  <script src="./js/storage.js"></script>
+  <script src="./js/i18n-global.js"></script>
+  <script src="./js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Cars - Quickly Rent</title><link rel="stylesheet" href="./css/style.css"></head>
+<body>
+  <header class="site-header"><nav class="navbar container"><div class="brand"><img class="brand-logo" src="./images/quickly-rent-logo.png" alt="Quickly Rent logo"><span class="brand-text">Quickly Rent</span></div><div class="footer-links"><a href="./agencies.html" data-key="back">Back</a></div></nav></header>
+  <main class="cars-page">
+    <section class="car-topbar">
+      <div class="container">
+        <a href="./agencies.html" class="back-link" data-key="back">← Back</a>
+        <h2 id="carsHeading" data-key="agencyCarsHeading">Agency Cars</h2>
+      </div>
+    </section>
+    <section class="car-filter-wrap">
+      <div class="container">
+        <div class="filter-pills">
+          <select id="priceFilterPill"><option value="0" data-key="anyPrice">Any Price</option><option value="7000">≤ 7000</option><option value="9000">≤ 9000</option><option value="12000">≤ 12000</option></select>
+          <select id="seatFilterPill"><option value="0" data-key="anySeats">Any Seats</option><option value="4">4+ Seats</option><option value="5">5+ Seats</option><option value="7">7+ Seats</option></select>
+          <select id="engineFilterPill"><option value="" data-key="anyEngine">Any Engine</option><option value="1.0L">1.0L</option><option value="1.2L">1.2L</option><option value="1.6L">1.6L</option><option value="2.0L">2.0L</option></select>
+          <select id="bagFilterPill"><option value="" data-key="bagSize">Bag Size</option><option value="small" data-key="small">small</option><option value="medium" data-key="medium">medium</option><option value="large" data-key="large">large</option></select>
+          <select id="mileageFilterPill"><option value="0" data-key="mileage">Mileage</option><option value="30000">≤ 30000 km</option><option value="60000">≤ 60000 km</option><option value="90000">≤ 90000 km</option></select>
+          <select id="transmissionFilterPill"><option value="" data-key="transmission">Transmission</option><option value="Manual" data-key="manual">Manual</option><option value="Automatic" data-key="automatic">Automatic</option></select>
+          <select id="chauffeurFilterPill"><option value="" data-key="chauffeur">Chauffeur</option><option value="yes" data-key="withDriver">With Driver</option><option value="no" data-key="noDriver">No Driver</option></select>
+        </div>
+      </div>
+    </section>
+    <section class="container section-pad card">
+      <div class="search-row">
+        <input id="carSearchInput" type="search" data-key-placeholder="searchCarsPlaceholder" placeholder="Search cars...">
+      </div>
+      <div id="carsList" class="cars-grid one-col-mobile"></div>
+    </section>
+  </main>
+  <script src="./data/data.js"></script><script src="./js/storage.js"></script><script src="./js/i18n-global.js"></script><script src="./js/cars.js"></script>
+</body>
+</html>

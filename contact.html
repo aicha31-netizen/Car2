@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contact - Quickly Rent</title><link rel="stylesheet" href="./css/style.css"></head>
+<body>
+  <header class="site-header"><nav class="navbar container"><div class="brand"><img class="brand-logo" src="./images/quickly-rent-logo.png" alt="Quickly Rent logo"><span class="brand-text">Quickly Rent</span></div><div class="footer-links"><a href="./index.html" data-key="navHome">Home</a></div></nav></header>
+  <main class="container section-pad card">
+    <h2 data-key="contactOwner">Contact the Owner</h2>
+    <p id="ownerContact"></p>
+    <h3 data-key="customerComplaintForm">Customer Complaint Form</h3>
+    <form id="complaintForm">
+      <div class="grid two">
+        <label><span data-key="email">Email</span><input id="complaintEmail" type="email" required></label>
+        <label><span data-key="bookingId">Booking ID</span><input id="complaintBookingId" type="text"></label>
+      </div>
+      <label><span data-key="message">Message</span><textarea id="complaintMessage" rows="4" required></textarea></label>
+      <label class="insurance-option"><input id="replacementRequest" type="checkbox"><span data-key="requestReplacement">Request a replacement car</span></label>
+      <button class="btn btn-primary" type="submit" data-key="submitComplaint">Submit Complaint</button>
+    </form>
+    <p id="complaintDone" class="muted"></p>
+  </main>
+  <script src="./data/data.js"></script><script src="./js/storage.js"></script><script src="./js/i18n-global.js"></script><script src="./js/contact.js"></script>
+</body>
+</html>
